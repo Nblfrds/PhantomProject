@@ -2,23 +2,35 @@
 body[data-theme="favorite"]{
     --bg--color: #5aa1ff;
     --text--color: #ffffff;
-    --btn-bg: rgb(153, 48, 153);
+    --btn-bg: rgb(48, 69, 153);
     --btn-text: white;
-    --btn-bg-hover: #c0e32f;
+    --btn-bg-hover: #e3952f;
+    --heading--glow:
+        0 0 6px #f83838,
+        0 0 18px #c70202,
+        0 0 36pc rgba(199, 2, 2, 0.65);
 }
 body[data-theme="light"]{
     --bg--color: #ffffff;
     --text--color: black;
-    --btn-bg: #d8ff3e;
+    --btn-bg: #c2ce8f;
     --btn-text: black;
-    --btn-bg-hover: #c0e32f;
+    --btn-bg-hover: #e3952f;
+    --heading--glow:
+        0 0 6px #38bdf8,
+        0 0 18px #0284c7,
+        0 0 36pc rgba(2, 132, 199, 0.65);
 }
 body[data-theme="dark"]{
     --bg--color: black;
     --text--color: white;
     --btn--bg:rgba(70, 68, 68, 0.653);
     --btn-text: white;
-    --btn-bg-hover: #c0e32f;
+    --btn-bg-hover: #e3952f;
+    --heading--glow:
+        0 0 6px #38bdf8,
+        0 0 18px #0284c7,
+        0 0 36pc rgba(2, 132, 199, 0.65);
 }
 #theme-toggle{
     padding: 10px 18px;
@@ -77,12 +89,13 @@ img{
     border-radius: 8px;
     align-items: center;
     justify-content: center;
+    border: 10px solid #1d018e;
 }
 h1{
     color: #f3f4f6;
-    text-shadow:
-        0 0 6px #38bdf8,
-        0 0 18px #0284c7,
-        0 0 36pc rgba(2, 132, 199, 0.65);
-    
+    text-shadow:var(--heading--glow); 
+}
+p{
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
 }
