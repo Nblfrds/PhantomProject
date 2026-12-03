@@ -73,7 +73,6 @@ body{
 }
 .navbar{
     background-color: var(--nav--bg);
-    
     padding: 10px;
     width: 100%;
     padding: 16px;
@@ -106,11 +105,9 @@ body{
 img{
     width:260px;
     height: 200px;
-    object-fit: cover;  
+    object-fit: cover; 
     object-position: center;
     border-radius: 8px;
-    align-items: center;
-    justify-content: center;
     border: 10px solid var(--border--color);
 }
 h1{
@@ -137,7 +134,7 @@ p{
 .profile-description {
     flex: 1;
     text-align: left;
-    font-size: 24px;
+    font-size: 26px;
     font-family: 'Times New Roman', Times, serif;
     margin: 0;
 }
@@ -155,4 +152,15 @@ p{
 .highlight-word {
     color: red;
     font-weight: bold;
+}
+p{
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+}
+p2{
+    font-size: 32px;
+}
+p3{
+    font-size: 34px;
+    font-style: italic;
 }
